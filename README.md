@@ -10,15 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/GQnyHJNrze">
-    <img src="https://img.shields.io/badge/Discord-Join%20DDMS%20Studio-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join DDMS Studio Discord" />
-  </a>
-  <a href="https://x.com/Makell_DDMS">
-    <img src="https://img.shields.io/badge/X-@Makell__DDMS-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @Makell_DDMS on X" />
-  </a>
-  <a href="https://github.com/mcantuj/DDMS-Engine">
-    <img src="https://img.shields.io/badge/DDMS%20Engine-Official%20Hub-F27A1A?style=for-the-badge&logo=github&logoColor=white" alt="DDMS Engine Hub" />
-  </a>
+  <a href="https://discord.gg/GQnyHJNrze"><img src="./badge_discord.png" alt="Join DDMS Studio Discord" height="28" /></a>
+  &nbsp;
+  <a href="https://x.com/Makell_DDMS"><img src="./badge_x.png" alt="Follow @Makell_DDMS on X" height="28" /></a>
+  &nbsp;
+  <a href="https://github.com/DDMS-Studio/DDMS-Engine"><img src="./badge_engine.png" alt="DDMS Engine Official Hub" height="28" /></a>
 </p>
 
 ---
@@ -29,7 +25,7 @@
 
 ### Featured Project
 
-- **[DDMS-Engine](https://github.com/mcantuj/DDMS-Engine)** — Official public home for the **DDMS Game Engine**: release downloads, documentation, community updates, and feedback tracking.
+- **[DDMS-Engine](https://github.com/DDMS-Studio/DDMS-Engine)** — Official public home for the **DDMS Game Engine**: release downloads, documentation, community updates, and feedback tracking.
 
 ### What We Build
 
